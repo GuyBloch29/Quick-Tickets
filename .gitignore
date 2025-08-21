@@ -1,0 +1,44 @@
+# === Node Modules ===
+node_modules/
+**/node_modules/
+
+# === Build Artifacts ===
+artifacts/
+cache/
+typechain/
+coverage/
+dist/
+build/
+
+# === Environment Files ===
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# === Hardhat Deploy Files ===
+deployments/
+*.log
+
+# === Operating System ===
+.DS_Store
+Thumbs.db
+
+# === VSCode ===
+.vscode/
+
+# === React Frontend Build ===
+frontend/build/
+
+# === Coverage Reports ===
+coverage/
+lcov-report/
+
+# === Misc ===
+*.tsbuildinfo
+yarn.lock
+package-lock.json
+
+# === Local Chain Data (Ganache/Hardhat Node) ===
+chain-data/
